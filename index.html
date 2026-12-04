@@ -1,0 +1,2585 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="robots" content="noindex">
+  <title>已讀回不回？陪孩子打贏社群反詐生存戰｜國中生家長防詐互動指南</title>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Figtree:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Vitals) */
+      --background: #ffffff;
+      --surface-container-low: #f1f7f8;
+      --surface-container: #e3f1f3;
+      --surface-container-high: #d5e9ec;
+
+      /* Text */
+      --on-surface: #1b2b33;
+      --on-surface-variant: #46585f;
+
+      /* Rules */
+      --outline: #7b9198;
+      --outline-variant: #d5e3e5;
+
+      /* Accents */
+      --primary: #0f7c8a;
+      --primary-hover: #0b626e;
+      --on-primary: #ffffff;
+      --primary-container: #e3f1f3;
+      --on-primary-container: #0a5560;
+      --secondary: #1d5e3a;
+      --tertiary: #2e7d4f;
+      --error: #b3261e;
+      --on-error: #ffffff;
+
+      /* Semantic */
+      --positive: #2e7d4f;
+      --warning: #b86e00;
+      --warning-bg: #fdf4e3;
+      --warning-text: #7a4800;
+      --error-bg: #fbeaea;
+      --ok-bg: #e7f4ec;
+
+      /* Data series */
+      --data-1: #0f7c8a;
+      --data-2: #2e7d4f;
+      --data-3: #b86e00;
+      --data-4: #5c5fb0;
+      --data-context: #b8c7ca;
+
+      /* Fonts */
+      --font-headline: 'Noto Sans TC', 'Figtree', sans-serif;
+      --font-body: 'Noto Sans TC', 'Atkinson Hyperlegible', sans-serif;
+      --font-label: 'Noto Sans TC', 'Figtree', sans-serif;
+
+      /* Shape */
+      --rounded: 0.625rem;
+      --rounded-lg: 0.875rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --top-bar: 6px solid var(--primary);
+      --status-bar-width: 4px;
+      --card-border: 1px solid var(--outline-variant);
+      --card-lift: 0 1px 2px rgb(27 43 51 / 0.05), 0 6px 16px rgb(27 43 51 / 0.05);
+      --focus: #0f7c8a;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(1.875rem, 1.35rem + 2.4vw, 2.85rem);
+      --headline-size: clamp(1.375rem, 1.15rem + 1.1vw, 1.875rem);
+      --subhead-size: clamp(1.125rem, 1.05rem + 0.4vw, 1.35rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.15vw, 0.84rem);
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      scroll-behavior: smooth;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-shell {
+      border-top: var(--top-bar);
+      min-height: 100vh;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-lg) var(--space-lg) var(--space-2xl);
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+    .page-grid * { min-width: 0; }
+
+    .wash-band {
+      background: var(--surface-container-low);
+      border-top: var(--card-border);
+      border-bottom: var(--card-border);
+      padding: var(--space-xl) 0;
+    }
+
+    .band-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 var(--space-lg);
+    }
+
+    /* Typography */
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-primary-container);
+      background: var(--primary-container);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      margin-bottom: var(--space-md);
+    }
+
+    h1.title {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--display-size);
+      line-height: 1.18;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .lede {
+      font-size: clamp(1.05rem, 1rem + 0.35vw, 1.2rem);
+      line-height: 1.65;
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+      margin: var(--space-md) 0 0;
+    }
+
+    h2.section-title {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      line-height: 1.25;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+
+    h3.subhead {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      line-height: 1.35;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs);
+    }
+
+    .section-lede {
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+      margin: 0 0 var(--space-lg);
+    }
+
+    /* Navigation anchor strip */
+    .toc-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: var(--card-border);
+    }
+
+    .toc-link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--card-border);
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .toc-link:hover {
+      background: var(--surface-container-low);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* Status cards (Treatment 1) */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .status-card {
+      background: var(--background);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      box-shadow: var(--card-lift);
+    }
+    .status-card[data-status="ok"] { border-left-color: var(--tertiary); }
+    .status-card[data-status="alert"] { border-left-color: var(--error); }
+    .status-card[data-status="warn"] { border-left-color: var(--data-3); }
+
+    .metric-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+    .metric-value {
+      font-family: var(--font-headline);
+      font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+      line-height: 1.2;
+    }
+    .metric-caption {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin-top: var(--space-xs);
+    }
+    .metric-caption[data-status="ok"] { color: var(--secondary); font-weight: 600; }
+    .metric-caption[data-status="alert"] { color: var(--error); font-weight: 600; }
+
+    /* Chips (Treatment 4) */
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--ok-bg);
+      color: var(--secondary);
+    }
+    .chip[data-status="info"] {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .chip[data-status="alert"] {
+      background: var(--error-bg);
+      color: var(--error);
+    }
+    .chip[data-status="warn"] {
+      background: var(--warning-bg);
+      color: var(--warning-text);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded);
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--body-size);
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+    }
+    .btn-primary:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .btn-secondary {
+      background: var(--background);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--surface-container-low);
+    }
+    .btn-subtle {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border-color: var(--outline-variant);
+    }
+    .btn-subtle:hover {
+      background: var(--surface-container);
+    }
+    .btn-danger-outline {
+      background: var(--background);
+      color: var(--error);
+      border-color: var(--error);
+    }
+    .btn-danger-outline:hover {
+      background: var(--error-bg);
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Callout panel */
+    .callout {
+      background: var(--primary-container);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      color: var(--on-primary-container);
+    }
+    .callout-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      margin: 0 0 var(--space-xs);
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    /* Quiz Modules (Pretest & Posttest) */
+    .quiz-panel {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--card-lift);
+    }
+
+    .quiz-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--card-border);
+      margin-bottom: var(--space-lg);
+    }
+
+    .quiz-item {
+      padding: var(--space-md) 0;
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .quiz-item:last-of-type {
+      border-bottom: none;
+    }
+
+    .quiz-question {
+      font-weight: 700;
+      color: var(--on-surface);
+      margin-bottom: var(--space-md);
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .q-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      min-width: 28px;
+      height: 28px;
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+
+    .options-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-sm);
+    }
+
+    .option-btn {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      width: 100%;
+      min-height: 44px;
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--background);
+      color: var(--on-surface);
+      font-size: var(--body-size);
+      line-height: 1.5;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .option-btn:hover:not(:disabled) {
+      background: var(--surface-container-low);
+      border-color: var(--primary);
+    }
+    .option-btn.selected {
+      background: var(--surface-container);
+      border-color: var(--primary);
+      box-shadow: inset 0 0 0 1px var(--primary);
+      font-weight: 600;
+    }
+    .option-btn.is-correct {
+      background: var(--ok-bg);
+      border-color: var(--tertiary);
+      box-shadow: inset 0 0 0 1px var(--tertiary);
+      color: var(--secondary);
+      font-weight: 600;
+    }
+    .option-btn.is-wrong {
+      background: var(--error-bg);
+      border-color: var(--error);
+      box-shadow: inset 0 0 0 1px var(--error);
+      color: var(--error);
+    }
+
+    .option-marker {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--outline);
+      font-size: var(--label-size);
+      font-weight: 700;
+      margin-top: 1px;
+    }
+    .option-btn.selected .option-marker {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--on-primary);
+    }
+    .option-btn.is-correct .option-marker {
+      background: var(--tertiary);
+      border-color: var(--tertiary);
+      color: var(--on-primary);
+    }
+    .option-btn.is-wrong .option-marker {
+      background: var(--error);
+      border-color: var(--error);
+      color: var(--on-error);
+    }
+
+    .feedback-box {
+      margin-top: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-size: 0.9375rem;
+      line-height: 1.55;
+      border-left: var(--status-bar-width) solid var(--primary);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+    }
+    .feedback-box.ok {
+      background: var(--ok-bg);
+      border-left-color: var(--tertiary);
+    }
+    .feedback-box.wrong {
+      background: var(--error-bg);
+      border-left-color: var(--error);
+    }
+
+    .quiz-footer {
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: var(--card-border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    /* Interactive DM Simulator */
+    .dm-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .dm-card {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      box-shadow: var(--card-lift);
+    }
+
+    .dm-bubble {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--on-surface);
+    }
+    .dm-source {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+
+    .dm-actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .dm-choice-btn {
+      min-height: 44px;
+      padding: var(--space-sm);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--background);
+      color: var(--on-surface);
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .dm-choice-btn:hover {
+      background: var(--surface-container-low);
+      border-color: var(--primary);
+    }
+    .dm-choice-btn.active-reply {
+      background: var(--error-bg);
+      border-color: var(--error);
+      color: var(--error);
+    }
+    .dm-choice-btn.active-ignore {
+      background: var(--ok-bg);
+      border-color: var(--tertiary);
+      color: var(--secondary);
+    }
+
+    /* Fake Account Challenge */
+    .account-challenge-box {
+      background: var(--background);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--data-3);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin-top: var(--space-lg);
+    }
+    .account-pair {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .account-card-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 56px;
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: 1.0625rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .account-card-btn:hover {
+      background: var(--surface-container);
+      border-color: var(--primary);
+    }
+    .account-card-btn.is-correct {
+      background: var(--ok-bg);
+      border-color: var(--tertiary);
+      color: var(--secondary);
+    }
+    .account-card-btn.is-wrong {
+      background: var(--error-bg);
+      border-color: var(--error);
+      color: var(--error);
+    }
+
+    /* Case Anatomy & 5-Step Switcher */
+    .case-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .case-tab-btn {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--background);
+      color: var(--on-surface);
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .case-tab-btn:hover {
+      background: var(--surface-container-low);
+    }
+    .case-tab-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .case-anatomy-card {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--card-lift);
+    }
+
+    .step-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .step-row {
+      display: grid;
+      grid-template-columns: 190px minmax(0, 1fr);
+      gap: var(--space-md);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      align-items: start;
+    }
+    .step-key {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      color: var(--on-primary-container);
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .step-num-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: var(--rounded-full);
+      background: var(--primary);
+      color: var(--on-primary);
+      font-size: var(--label-size);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Legal comparison */
+    .legal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    /* Parenting SOP switcher */
+    .sop-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .sop-btn {
+      min-height: 52px;
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--background);
+      color: var(--on-surface);
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .sop-btn:hover {
+      background: var(--surface-container-low);
+      border-color: var(--primary);
+    }
+    .sop-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .sop-detail {
+      background: var(--background);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--error);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .sop-detail[data-level="info"] {
+      border-left-color: var(--primary);
+    }
+
+    /* Family 4-grid card builder */
+    .card-wrapper { container-type: inline-size; }
+    .builder-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+    }
+    .field-hint {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .text-input {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline);
+      background: var(--background);
+      color: var(--on-surface);
+      font-size: var(--body-size);
+    }
+    .text-input:focus {
+      border-color: var(--primary);
+      box-shadow: inset 0 0 0 1px var(--primary);
+      outline: none;
+    }
+
+    /* Reference Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+    table.channel-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    .channel-table th {
+      background: var(--surface-container-low);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      padding: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .channel-table td {
+      padding: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+    }
+    .channel-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* SVG Results Comparison Chart */
+    .chart-box {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin-top: var(--space-lg);
+      min-height: 260px;
+    }
+    .chart-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.0625rem;
+      margin: 0 0 var(--space-xs);
+    }
+    .chart-subtitle {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-md);
+    }
+    .svg-chart {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .inline-notice {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin-top: var(--space-xs);
+    }
+    .inline-notice.ok {
+      color: var(--secondary);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: var(--card-border);
+      padding: var(--space-xl) var(--space-lg);
+      max-width: 1040px;
+      margin: 0 auto;
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    /* iPad / touch friendly */
+    .page-shell {
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    button, a, .text-input {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn, .option-btn, .dm-choice-btn, .case-tab-btn, .toc-link { min-height: 48px; }
+    .option-btn { padding: var(--space-md); }
+    .text-input { min-height: 52px; font-size: max(16px, var(--body-size)); }
+    .btn-lg {
+      min-height: 60px;
+      padding: var(--space-md) var(--space-xl);
+      font-size: 1.125rem;
+      font-weight: 700;
+    }
+    .btn-block { width: 100%; }
+    .required-mark { color: var(--error); margin-left: 2px; }
+
+    /* Basic info */
+    .choice-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .choice-btn {
+      min-height: 56px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--background);
+      color: var(--on-surface);
+      font-size: var(--body-size);
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .choice-btn:hover { background: var(--surface-container-low); border-color: var(--primary); }
+    .choice-btn.selected {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--on-primary);
+    }
+
+    /* Submit section */
+    .checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 var(--space-lg);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .checklist a {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 52px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .checklist li[data-done="true"] a {
+      background: var(--ok-bg);
+      border-color: var(--tertiary);
+      color: var(--secondary);
+    }
+    .checklist li[data-done="false"][data-required="true"] a {
+      background: var(--warning-bg);
+      border-color: var(--data-3);
+      color: var(--warning-text);
+    }
+    .check-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: var(--rounded-full);
+      border: 2px solid currentColor;
+      font-weight: 800;
+      font-size: 0.875rem;
+    }
+    .check-tag {
+      margin-left: auto;
+      font-size: var(--label-size);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .submit-status {
+      margin-top: var(--space-md);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      border-left: var(--status-bar-width) solid var(--primary);
+      background: var(--surface-container-low);
+      font-weight: 600;
+    }
+    .submit-status[data-state="sending"] { background: var(--primary-container); color: var(--on-primary-container); }
+    .submit-status[data-state="error"] { background: var(--error-bg); border-left-color: var(--error); color: var(--error); }
+    .success-panel {
+      text-align: center;
+      padding: var(--space-xl) var(--space-lg);
+      border-radius: var(--rounded-lg);
+      background: var(--ok-bg);
+      border: 1px solid var(--tertiary);
+      color: var(--secondary);
+    }
+    .success-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 800;
+      margin-bottom: var(--space-sm);
+    }
+    .success-panel p { margin: 0 0 var(--space-md); color: var(--on-surface); }
+
+    @media (max-width: 640px) {
+      .page-grid { padding: var(--space-md); gap: var(--space-lg); }
+      .band-inner { padding: 0 var(--space-md); }
+      .step-row { grid-template-columns: 1fr; gap: var(--space-xs); }
+      .quiz-panel, .dm-card, .case-anatomy-card { padding: var(--space-md); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Hero & Progress Dashboard -->
+    <header class="page-grid" style="padding-bottom: 0;">
+      <div>
+        <span class="kicker">
+          <i data-lucide="shield-check" style="width:16px;height:16px;" aria-hidden="true"></i>
+          國中生家長專屬｜社群反詐親職實戰課
+        </span>
+        <h1 class="title">已讀回不回？陪孩子打贏社群反詐生存戰</h1>
+        <p class="lede">
+          把國中教室裡的反社群詐騙課程帶回家。透過 <strong>5 分鐘前測、3 大真實青少年話術拆解、親職溝通與緊急 SOP，以及課後對照測驗</strong>，幫您快速看懂孩子在抖音、IG、遊戲裡遇到的私訊陷阱，成為孩子最信任的防詐隊友。
+        </p>
+
+        <nav class="toc-nav" aria-label="章節導覽">
+          <a class="toc-link" href="#basic-info">0. 填寫基本資料</a>
+          <a class="toc-link" href="#pretest">1. 互動前測（基準檢視）</a>
+          <a class="toc-link" href="#scam-patterns">2. 三大社群陷阱與假帳號辨識</a>
+          <a class="toc-link" href="#five-steps">3. 反詐 5 步驟與案例解剖</a>
+          <a class="toc-link" href="#legal-line">4. 未成年法律紅線</a>
+          <a class="toc-link" href="#parenting-sop">5. 親職應對與求助 SOP</a>
+          <a class="toc-link" href="#posttest">6. 互動後測與成效比對</a>
+          <a class="toc-link" href="#submit-survey">7. 送出問卷</a>
+        </nav>
+      </div>
+
+      <!-- Progress Summary Cards -->
+      <section aria-label="學習進度總覽">
+        <div class="metrics-grid">
+          <div class="status-card" id="card-pretest-stat" data-status="info">
+            <div class="metric-label">前測基準分數</div>
+            <div class="metric-value" id="stat-pretest-val">尚未完成</div>
+            <div class="metric-caption" id="stat-pretest-cap">先做 5 題前測，了解防詐直覺</div>
+          </div>
+          <div class="status-card" id="card-lab-stat" data-status="info">
+            <div class="metric-label">實戰拆解完成度</div>
+            <div class="metric-value" id="stat-lab-val">0 / 4</div>
+            <div class="metric-caption" id="stat-lab-cap">包含 3 則私訊體驗與假帳號辨識</div>
+          </div>
+          <div class="status-card" id="card-posttest-stat" data-status="info">
+            <div class="metric-label">後測檢核分數</div>
+            <div class="metric-value" id="stat-posttest-val">尚未完成</div>
+            <div class="metric-caption" id="stat-posttest-cap">完成課程後驗收學習成果</div>
+          </div>
+          <div class="status-card" id="card-growth-stat" data-status="info">
+            <div class="metric-label">學習成長幅度</div>
+            <div class="metric-value" id="stat-growth-val">—</div>
+            <div class="metric-caption" id="stat-growth-cap">完成前、後測後自動計算進步分數</div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <!-- Section 0: Basic Info -->
+      <section id="basic-info" class="page-grid" style="padding-bottom: 0;">
+        <div class="quiz-panel">
+          <span class="chip" data-status="info">開始前｜簡單基本資料</span>
+          <h2 class="section-title" style="margin-top: var(--space-sm);">請先填寫兩項基本資料</h2>
+          <p class="section-lede" style="margin-bottom: var(--space-md);">
+            僅用於統計本次親職日的學習成效，不收集孩子姓名、電話或地址。作答進度只暫存在這台裝置上，最後按「送出問卷」才會傳給老師。
+          </p>
+
+          <div class="builder-grid">
+            <div class="field-group">
+              <label class="field-label" for="info-class">孩子的班級<span class="required-mark" aria-hidden="true">*</span></label>
+              <span class="field-hint">請填班級代號，例如 701、815</span>
+              <input class="text-input" id="info-class" type="text" inputmode="numeric" maxlength="6" autocomplete="off" required oninput="updateBasicInfo('className', this.value)" placeholder="例如：701">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="info-name">家長姓名（選填，可留空）</label>
+              <span class="field-hint">若想填寫，寫姓氏即可，例如「王」</span>
+              <input class="text-input" id="info-name" type="text" maxlength="20" autocomplete="off" oninput="updateBasicInfo('parentName', this.value)" placeholder="可不填">
+            </div>
+          </div>
+
+          <div class="field-group" style="margin-top: var(--space-lg);">
+            <span class="field-label" id="info-role-label">您是孩子的<span class="required-mark" aria-hidden="true">*</span></span>
+            <div class="choice-grid" role="radiogroup" aria-labelledby="info-role-label" id="info-role-group"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Interactive Pre-Test -->
+      <section id="pretest" class="page-grid">
+        <div>
+          <span class="chip" data-status="info">步驟一｜學習前先測驗</span>
+          <h2 class="section-title" style="margin-top: var(--space-sm);">互動前測：遇到這些情況，您會怎麼判斷？</h2>
+          <p class="section-lede">
+            這 5 題模擬國中生最常遭遇的社群私訊與家長第一線的處置直覺。請依直覺作答，送出後可立即看到解析，並記錄您的起始基準分數。
+          </p>
+
+          <div class="quiz-panel">
+            <div class="quiz-header-bar">
+              <div>
+                <h3 class="subhead" style="margin:0;">家長防詐認知前測（共 5 題，滿分 100 分）</h3>
+                <div class="inline-notice" id="pretest-progress-text">請回答全部 5 題後點擊「批改前測」</div>
+              </div>
+              <span class="chip" id="pretest-badge" data-status="info">作答中</span>
+            </div>
+
+            <div id="pretest-container"></div>
+
+            <div class="quiz-footer">
+              <div class="btn-row">
+                <button type="button" class="btn btn-primary" id="btn-submit-pretest" onclick="submitQuiz('pretest')">
+                  批改前測並查看解析
+                </button>
+                <button type="button" class="btn btn-subtle" id="btn-redo-pretest" onclick="resetQuizOnly('pretest', this)" style="display:none;">
+                  重新作答前測
+                </button>
+              </div>
+              <div id="pretest-summary-inline" class="inline-notice"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Classroom Simulation & Scam Patterns -->
+      <section id="scam-patterns" class="wash-band">
+        <div class="band-inner">
+          <span class="chip" data-status="warn">步驟二｜看懂孩子的手機私訊</span>
+          <h2 class="section-title" style="margin-top: var(--space-sm);">課堂第一關搬回家：這 3 則私訊，孩子為什麼會心動？</h2>
+          <p class="section-lede">
+            在國中課堂上，老師會唸出 3 則青少年常在抖音、IG 或手遊收到的私訊，請學生雙手比圈（會回）或比叉（不會回）。請您也試著點擊判斷，看看每則訊息背後藏了什麼心理話術。
+          </p>
+
+          <div class="dm-grid" id="dm-simulator-grid"></div>
+
+          <!-- Fake account 10-second spot check -->
+          <div class="account-challenge-box">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-sm);">
+              <div>
+                <span class="chip" data-status="info">實戰小測驗｜找出可疑帳號</span>
+                <h3 class="subhead" style="margin-top:var(--space-sm);">以下哪一個 IG 帳號可能是假帳號？</h3>
+                <p style="margin:0; color:var(--on-surface-variant);">
+                  課堂中曾請學生在 10 秒內判斷兩個陌生私訊帳號。請點擊您認為有問題的帳號：
+                </p>
+              </div>
+            </div>
+
+            <div class="account-pair">
+              <button type="button" class="account-card-btn" id="acc-btn-real" onclick="pickAccount('real')">
+                <span>chen.yuting_08</span>
+                <span class="chip" data-status="info">點選檢查</span>
+              </button>
+              <button type="button" class="account-card-btn" id="acc-btn-fake" onclick="pickAccount('fake')">
+                <span>chifjthlsxsw08</span>
+                <span class="chip" data-status="info">點選檢查</span>
+              </button>
+            </div>
+            <div id="account-feedback" style="margin-top: var(--space-md);"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: 5-Step Framework & Real Teen Cases -->
+      <section id="five-steps" class="page-grid">
+        <div>
+          <span class="chip" data-status="info">步驟三｜教孩子一套帶得走的思考工具</span>
+          <h2 class="section-title" style="margin-top: var(--space-sm);">用「反詐 5 步驟」拆解 3 大真實青少年案件</h2>
+          <p class="section-lede">
+            只說「不要亂回陌生人」往往沒用，因為詐騙會偽裝成官方客服或同學朋友。課堂教孩子用「5 個提問」放慢速度、看穿破綻。請切換下方 A、B、C 三張真實案例卡，看如何一步步拆解，以及家長在其中的關鍵角色：
+          </p>
+
+          <div class="case-tabs" role="tablist" aria-label="真實案例解剖選擇">
+            <button type="button" class="case-tab-btn active" id="tab-case-A" onclick="selectCase('A')">
+              A 卡｜送遊戲帳號卻寄出 SIM 卡
+            </button>
+            <button type="button" class="case-tab-btn" id="tab-case-B" onclick="selectCase('B')">
+              B 卡｜深夜假帳戶凍結（阿嬤成功攔截）
+            </button>
+            <button type="button" class="case-tab-btn" id="tab-case-C" onclick="selectCase('C')">
+              C 卡｜同學介紹出門領錢當車手
+            </button>
+          </div>
+
+          <div class="case-anatomy-card" id="case-detail-panel"></div>
+        </div>
+      </section>
+
+      <!-- Section 4: Legal Responsibility -->
+      <section id="legal-line" class="wash-band">
+        <div class="band-inner">
+          <span class="chip" data-status="alert">步驟四｜家長必須知道的法律界線</span>
+          <h2 class="section-title" style="margin-top: var(--space-sm);">未成年不是免死金牌！出借帳戶與當車手的雙重代價</h2>
+          <p class="section-lede">
+            許多國中生誤以為「我只是幫忙收包裹、借朋友帳號用一下、去超商領個錢」不會有事。在法律上，不只孩子會面臨刑責，家長也須承擔民事連帶賠償。
+          </p>
+
+          <div class="legal-grid">
+            <div class="status-card" data-status="alert">
+              <div class="metric-label">刑事責任｜刑法第 339-4 條加重詐欺罪</div>
+              <div class="metric-value">1 年以上、7 年以下有期徒刑</div>
+              <p style="margin: var(--space-sm) 0 0; color: var(--on-surface);">
+                只要<strong>幫詐團領錢（車手）、代收包裹、出借銀行帳戶或寄出 SIM 卡</strong>，都可能觸犯加重詐欺或洗錢相關罪責，留下前科與少年保護處分紀錄，並非「沒滿 18 歲就沒事」。
+              </p>
+            </div>
+
+            <div class="status-card" data-status="warn">
+              <div class="metric-label">民事責任｜民法第 187 條法定代理人責任</div>
+              <div class="metric-value">父母原則上須負連帶賠償</div>
+              <p style="margin: var(--space-sm) 0 0; color: var(--on-surface);">
+                未成年人因涉入詐騙侵害他人財產權益時，<strong>父母原則上須與孩子負連帶損害賠償責任</strong>。被害人受騙金額動輒數十萬至數百萬元，將直接衝擊整個家庭經濟。
+              </p>
+            </div>
+          </div>
+
+          <div class="callout" style="margin-top: var(--space-lg);">
+            <div class="callout-title">
+              <i data-lucide="message-square-heart" style="width:18px;height:18px;" aria-hidden="true"></i>
+              親職溝通翻譯：別用恐嚇，改用「保護全家」的語氣談法律
+            </div>
+            <p style="margin:0;">
+              建議家長告訴孩子：「現在很多壞人專挑國中生，因為他們騙你說未成年沒關係、只是幫忙領錢。其實這會讓你吃上官司，爸媽也要陪著賠錢。只要任何工作或好康要你的銀行帳戶、提款卡、手機門號，或叫你去幫忙領錢，一定要立刻拒絕並告訴我們。」
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Parenting Strategies & Emergency SOP -->
+      <section id="parenting-sop" class="page-grid">
+        <div>
+          <span class="chip" data-status="ok">步驟五｜親職應對技巧與求助管道</span>
+          <h2 class="section-title" style="margin-top: var(--space-sm);">被騙不丟臉，請勇敢說出來：父母如何接住孩子？</h2>
+          <p class="section-lede">
+            孩子遇到怪怪的私訊或已經受騙時，往往因害怕被責罵、被沒收手機而選擇隱瞞，反而給了詐騙集團二次勒索的空間。掌握以下緊急應變與溝通原則，讓家成為孩子最安全的避風港。
+          </p>
+
+          <!-- Interactive Emergency SOP Switcher -->
+          <h3 class="subhead">突發狀況應變指引（點擊對應情境查看立即作法）</h3>
+          <div class="sop-grid" role="tablist" aria-label="緊急狀況處理選擇">
+            <button type="button" class="sop-btn active" id="sop-btn-unsure" onclick="selectSop('unsure')">
+              <i data-lucide="help-circle" style="width:18px;height:18px;flex-shrink:0;" aria-hidden="true"></i>
+              <span>不確定是不是詐騙</span>
+            </button>
+            <button type="button" class="sop-btn" id="sop-btn-threat" onclick="selectSop('threat')">
+              <i data-lucide="alert-triangle" style="width:18px;height:18px;flex-shrink:0;" aria-hidden="true"></i>
+              <span>正在被威脅恐嚇</span>
+            </button>
+            <button type="button" class="sop-btn" id="sop-btn-paid" onclick="selectSop('paid')">
+              <i data-lucide="credit-card" style="width:18px;height:18px;flex-shrink:0;" aria-hidden="true"></i>
+              <span>已給帳號、驗證碼或付錢</span>
+            </button>
+            <button type="button" class="sop-btn" id="sop-btn-photo" onclick="selectSop('photo')">
+              <i data-lucide="shield-alert" style="width:18px;height:18px;flex-shrink:0;" aria-hidden="true"></i>
+              <span>被要求或拿私密照威脅</span>
+            </button>
+          </div>
+
+          <div class="sop-detail" id="sop-detail-panel" data-level="info"></div>
+
+          <!-- Help Channels Table -->
+          <h3 class="subhead" style="margin-top: var(--space-xl);">完整反詐求助與查證資源清單</h3>
+          <div class="table-wrap" style="margin-top: var(--space-sm);">
+            <table class="channel-table">
+              <thead>
+                <tr>
+                  <th scope="col">資源／對象</th>
+                  <th scope="col">適用時機</th>
+                  <th scope="col">家長可協助的行動</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>165 反詐騙諮詢專線</strong></td>
+                  <td>收到可疑私訊、連結、徵才訊息，不確定是否為詐騙時</td>
+                  <td>撥打 165（24 小時）由專人協助查證；同時也可至「165 全民防騙網」或「165 打詐儀錶板」查詢最新詐騙手法。</td>
+                </tr>
+                <tr>
+                  <td><strong>110 報警／鄰近派出所</strong></td>
+                  <td>正在被威脅恐嚇、已匯款、寄出金融卡／SIM 卡或遭私密照勒索</td>
+                  <td>如 B 卡阿嬤的做法，陪孩子帶著完整手機對話截圖直接到派出所報案，留下報案證明以利止付或後續司法釐清。</td>
+                </tr>
+                <tr>
+                  <td><strong>銀行客服／電信公司</strong></td>
+                  <td>已經給出帳號、密碼、驗證碼，或寄出提款卡、SIM 卡</td>
+                  <td>家長立即協助聯繫銀行辦理掛失與帳戶凍結，並通知電信公司停用遭寄出的門號，切斷詐團繼續犯案的工具。</td>
+                </tr>
+                <tr>
+                  <td><strong>導師、輔導老師、學務處</strong></td>
+                  <td>詐騙透過同學牽線（如 C 卡）、校園人際網或同儕集體受騙</td>
+                  <td>把截圖提供給學校導師或輔導室，讓學校及時介入關懷並提醒其他同學，防止班上出現更多受害者或少年車手。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Family 4-Grid Anti-Scam Story Card Builder (from Worksheet Level 4) -->
+          <div class="quiz-panel card-wrapper" style="margin-top: var(--space-xl);">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:var(--space-md); margin-bottom: var(--space-md);">
+              <div>
+                <span class="chip" data-status="info">課堂第四關延伸｜親子共創行動</span>
+                <h3 class="subhead" style="margin-top: var(--space-sm);">建立我們家的「反詐限動 4 格備忘卡」</h3>
+                <p style="margin:0; color:var(--on-surface-variant);">
+                  課堂中孩子會製作 4 格「反詐限時動態」。建議您和孩子一起填寫這 4 格，將防詐約定具體寫下來，完成後可一鍵下載存檔或貼在書桌旁。
+                </p>
+              </div>
+              <button type="button" class="btn btn-secondary" onclick="loadSampleFamilyCard()">
+                填入範例參考
+              </button>
+            </div>
+
+            <div class="builder-grid">
+              <div class="field-group">
+                <label class="field-label" for="card-headline">1. 吸睛提醒標題</label>
+                <span class="field-hint">一句讓孩子願意停下來看的提醒</span>
+                <input class="text-input" id="card-headline" type="text" oninput="updateFamilyCard('headline', this.value)" placeholder="例如：已讀不回不吃虧，先問爸媽最保險">
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="card-phrase">2. 我們最常警覺的詐騙話術</label>
+                <span class="field-hint">記下最容易誘惑孩子的話術關鍵字</span>
+                <input class="text-input" id="card-phrase" type="text" oninput="updateFamilyCard('phrase', this.value)" placeholder="例如：免費送頂級帳號、日領1500、不能告訴家人">
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="card-motto">3. 家庭破解金句</label>
+                <span class="field-hint">親子約定好的共同口訣</span>
+                <input class="text-input" id="card-motto" type="text" oninput="updateFamilyCard('motto', this.value)" placeholder="例如：要我保密不准問大人，就是百分百詐騙">
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="card-help">4. 家庭專屬求助約定</label>
+                <span class="field-hint">誰是第一順位隊友？先做什麼？</span>
+                <input class="text-input" id="card-help" type="text" oninput="updateFamilyCard('help', this.value)" placeholder="例如：先截圖給媽媽看，一起打 165 或找導師確認">
+              </div>
+            </div>
+
+            <div class="quiz-footer">
+              <div class="btn-row">
+                <button type="button" class="btn btn-primary" onclick="exportFamilyGuide()">
+                  <i data-lucide="download" style="width:18px;height:18px;" aria-hidden="true"></i>
+                  下載家庭反詐備忘單 (.txt)
+                </button>
+              </div>
+              <div class="inline-notice" id="family-card-status">內容會自動儲存在您的學習進度中</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Interactive Post-Test & Comparison -->
+      <section id="posttest" class="wash-band">
+        <div class="band-inner">
+          <span class="chip" data-status="ok">步驟六｜成果驗收與前後對照</span>
+          <h2 class="section-title" style="margin-top: var(--space-sm);">互動後測：現在遇到孩子求助，您準備好了嗎？</h2>
+          <p class="section-lede">
+            這 5 題結合真實情境、法律責任與親職應對，協助您檢驗學習成果。完成後將與您的前測成績並排比對，確認是否已進入「家長防詐安心區間」。
+          </p>
+
+          <div class="quiz-panel">
+            <div class="quiz-header-bar">
+              <div>
+                <h3 class="subhead" style="margin:0;">家長防詐實戰後測（共 5 題，滿分 100 分）</h3>
+                <div class="inline-notice" id="posttest-progress-text">請回答全部 5 題後點擊「批改後測」</div>
+              </div>
+              <span class="chip" id="posttest-badge" data-status="info">作答中</span>
+            </div>
+
+            <div id="posttest-container"></div>
+
+            <div class="quiz-footer">
+              <div class="btn-row">
+                <button type="button" class="btn btn-primary" id="btn-submit-posttest" onclick="submitQuiz('posttest')">
+                  批改後測並檢視學習成果
+                </button>
+                <button type="button" class="btn btn-subtle" id="btn-redo-posttest" onclick="resetQuizOnly('posttest', this)" style="display:none;">
+                  重新作答後測
+                </button>
+              </div>
+              <div id="posttest-summary-inline" class="inline-notice"></div>
+            </div>
+          </div>
+
+          <!-- Results Chart with Target Reference Range Band (Vitals Treatment 5) -->
+          <div class="chart-box" id="comparison-chart-box">
+            <h3 class="chart-title">前測 vs. 後測防詐實戰力比較圖</h3>
+            <p class="chart-subtitle" id="chart-narrative-caption">
+              綠色參考區間帶代表「80–100 分安心防護目標」。完成前測與後測後，圖表會自動呈現您的成長軌跡。
+            </p>
+            <div id="comparison-chart-wrap" style="min-height: 200px;"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Submit Survey -->
+      <section id="submit-survey" class="page-grid">
+        <div class="quiz-panel">
+          <span class="chip" data-status="ok">最後一步｜送出問卷</span>
+          <h2 class="section-title" style="margin-top: var(--space-sm);">確認完成項目後，送出給老師</h2>
+          <p class="section-lede" style="margin-bottom: var(--space-md);">
+            送出內容包含：基本資料、前測與後測作答、3 則私訊判斷、假帳號選擇，以及家庭反詐 4 格卡。標示「必填」的項目完成後即可送出，每位家長只需送出一次。
+          </p>
+          <ul class="checklist" id="submit-checklist"></ul>
+          <div id="submit-area"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer & Reset -->
+    <footer class="site-footer">
+      <div>
+        <div><strong>資料來源：</strong>國中反社群詐騙課程教材《已讀回不回？社群反詐生存戰！》簡報與課堂學習單，並整合 165 反詐騙諮詢專線、110 報警及「165 全民防騙網／打詐儀錶板」指引編製。</div>
+        <div style="margin-top: var(--space-xs);">本頁面僅供親職防詐教育與練習使用；遇緊急詐騙案件請立即撥打 165 或 110。</div>
+      </div>
+      <div class="btn-row">
+        <button type="button" class="btn btn-danger-outline" id="btn-reset-all" onclick="resetAllProgress(this)">
+          清除本機所有作答紀錄
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // =========================================================================
+    // ★ 設定：把 Google Apps Script 部署後拿到的「網頁應用程式網址」
+    //   貼在下面兩個雙引號之間（取代中文字），網址結尾是 /exec
+    //   例如："https://script.google.com/macros/s/AKfycb.../exec"
+    // =========================================================================
+    const GAS_URL = "https://script.google.com/macros/s/AKfycbzdVnPveosQNyr8dadVBgHWaMETqiYrpmqcAxo_BUmBhWhJ-JlllbnmyDQ4JZbmnn2D-Q/exec";
+
+    // 本機暫存用的鍵名（改了版本號就會讓所有裝置從空白開始）
+    const STORAGE_KEY = `antiScamParentSurvey_v1`;
+
+    // =========================================================================
+    // Data Definitions (All strings in backtick template literals for safety)
+    // =========================================================================
+    const PRETEST_QUESTIONS = [
+      {
+        id: `pre1`,
+        question: `孩子在遊戲裡收到陌生私訊：「恭喜抽中免費頂級手遊帳號，請加官方客服 LINE 領取！」這則訊息最核心的風險是什麼？`,
+        options: [
+          `只是遊戲公司行銷活動，加 LINE 確認一下沒關係`,
+          `利用「免費高價值誘惑」將孩子從遊戲導流到外部假客服 LINE，進而索取個資、驗證碼或門號`,
+          `只要不花錢買點數就絕對安全`,
+          `頂級帳號通常有綁定實名，所以不會是詐騙`
+        ],
+        correct: 1,
+        explanation: `這是課堂私訊第 1 則與真實 A 卡案例的典型話術：「免費送東西＋假客服導流」。詐團常要求轉移到 LINE 後，進一步騙取帳號密碼或要求寄出手機 SIM 卡。`
+      },
+      {
+        id: `pre2`,
+        question: `社群出現徵才私訊：「學生在家滑手機日領 1,500，只要提供帳戶收款，免經驗、不用告訴家人。」為什麼「不用告訴家人」是極度危險的訊號？`,
+        options: [
+          `因為這份工作屬於商業機密，不能讓外人知道`,
+          `因為是青少年專屬打工，家長通常不了解行情`,
+          `正當工作不會要求對監護人保密；對方其實是想利用孩子的人頭帳戶洗錢，或吸收孩子當車手`,
+          `只要沒有提供提款卡密碼，單純提供帳號收款就不會違法`
+        ],
+        correct: 2,
+        explanation: `課堂私訊第 2 則明確指出「輕鬆高薪＋要你保密」是高風險話術。提供帳戶收款不僅會讓帳戶變警示帳戶，更可能觸犯加重詐欺罪。`
+      },
+      {
+        id: `pre3`,
+        question: `孩子半夜網購時跳出訊息：「購物帳戶因異常已被凍結，請 10 分鐘內點連結驗證，否則永久停權。」這利用了哪種心理機制？`,
+        options: [
+          `製造恐慌與限時壓力，讓青少年來不及查證或問大人就點進釣魚連結`,
+          `幫助用戶快速保護帳號安全的正常系統流程`,
+          `提醒孩子半夜不要網購的防沉迷機制`,
+          `只要連結看起來有購物平台名稱就一定是真的`
+        ],
+        correct: 0,
+        explanation: `課堂私訊第 3 則話術就是「製造恐慌＋限時壓力」。真正遇到帳戶問題不會要求在 10 分鐘內點陌生連結驗證，應直接透過官方 App 或詢問大人查證。`
+      },
+      {
+        id: `pre4`,
+        question: `關於國中生若受同學介紹幫忙「出門領錢」或「寄出 SIM 卡」的法律後果，下列敘述何者正確？`,
+        options: [
+          `未滿 18 歲受未成年保護，完全不會有刑事或民事責任`,
+          `只有主謀才會被罰，幫忙領錢或寄門號只是跑腿不構成犯罪`,
+          `孩子可能觸犯刑法加重詐欺罪（1 至 7 年有期徒刑），且父母依民法原則上須負連帶賠償責任`,
+          `只要事後把領到的酬勞退還，就不會留下任何紀錄`
+        ],
+        correct: 2,
+        explanation: `未成年不是免死金牌！依刑法第 339-4 條加重詐欺可處 1 年以上、7 年以下有期徒刑；依民法第 187 條，未成年人侵害他人，父母原則上須連帶賠償。`
+      },
+      {
+        id: `pre5`,
+        question: `如果孩子哭著承認「被網友威脅傳更多私密照，不然就要把照片發出去」，家長當下最正確的處置是？`,
+        options: [
+          `先大聲責罵並沒收手機，再自己私下傳訊警告對方`,
+          `為了快速息事寧人，趕快匯一筆封口費給對方`,
+          `先穩定孩子情緒不責備，立刻守住「不再傳、不付錢、保留紀錄」，並陪同報警處理`,
+          `叫孩子把對話紀錄與帳號全部刪除，當作沒發生過`
+        ],
+        correct: 2,
+        explanation: `面對私密照威脅，付錢只會引來不斷勒索，刪除紀錄會讓警方難以追查。正確原則是：不再傳、不付錢、保留完整紀錄、告訴大人並立即報警（110）。`
+      }
+    ];
+
+    const POSTTEST_QUESTIONS = [
+      {
+        id: `post1`,
+        question: `孩子說：「同學介紹一個輕鬆兼職，只要去超商幫忙領個錢或收包裹就有 1,500 元酬勞。」身為家長，您最該如何提醒？`,
+        options: [
+          `既然是認識的同學介紹，應該沒問題，去領一次看看`,
+          `立刻點出這是「車手／收水」陷阱，說明依刑法第 339-4 條可能面臨 1 至 7 年刑責，並了解是否還有其他同學受騙以便通知學校`,
+          `叫他領完錢不要留下名字就好`,
+          `只要金額不大，就當作孩子練膽量的社會經驗`
+        ],
+        correct: 1,
+        explanation: `對應真實 C 卡案例：10–15 歲少年經同學介紹出門領錢，第一次當車手就被警方查獲。同儕牽線是最常見的滲透方式，除了阻止孩子，也應聯繫導師或學務處協助防範擴散。`
+      },
+      {
+        id: `post2`,
+        question: `孩子半夜拿著手機衝來問您：「網購客服傳連結說我帳戶被凍結，只剩 8 分鐘可以驗證，怎麼辦？」最能複製 B 卡成功攔截經驗的作法是？`,
+        options: [
+          `因為時間快到了，先點進去填資料再說`,
+          `嫌孩子半夜不睡覺，先沒收手機明天再處理`,
+          `先肯定孩子願意拿來問大人，安撫慌張情緒、絕不點連結，必要時帶截圖撥打 165 或到派出所查證`,
+          `叫孩子回傳帳號密碼請客服幫忙解凍`
+        ],
+        correct: 2,
+        explanation: `B 卡真實案例中，國中生深夜遇到假「帳戶凍結」通知，正是因為告訴阿嬤、由阿嬤帶去派出所查證而成功攔截。家長穩住情緒並陪著查證，就是最強防線。`
+      },
+      {
+        id: `post3`,
+        question: `孩子在 IG 收到陌生帳號「chifjthlsxsw08」私訊送虛寶。若想陪孩子用「反詐 5 步驟」自己發現破綻，下列哪組引導提問最有效？`,
+        options: [
+          `「你是笨嗎？一看就知道是假的，快刪掉！」`,
+          `「我們看第 1 步和第 4 步：這帳號名字像真人嗎？它要求你加 LINE 還說別問爸媽，哪裡怪怪的？」`,
+          `「只要對方有頭貼，就表示是真人帳號可以回」`,
+          `「以後不准再用 IG，這樣就不會被騙了」`
+        ],
+        correct: 1,
+        explanation: `透過「反詐 5 步驟」（1. 誰傳的？ 2. 要我做什麼？ 3. 用什麼話術？ 4. 哪裡怪？ 5. 我怎麼做？）用提問引導孩子思考，能培養孩子一輩子受用的辨識力，而非單靠禁止上網。`
+      },
+      {
+        id: `post4`,
+        question: `若孩子已經不小心寄出手機 SIM 卡（如 A 卡案例），或已經交出網銀帳號與驗證碼，家長第一時間的止損順序應為何？`,
+        options: [
+          `等明天早上看有沒有異常扣款再決定`,
+          `先聯繫電信公司停用 SIM 卡或向銀行掛失止付，保留對話與寄件紀錄後立刻撥打 110 報警`,
+          `把手機恢復原廠設定就能切斷聯繫`,
+          `打電話給對方要求把卡片寄回來`
+        ],
+        correct: 1,
+        explanation: `門號與帳戶一旦交出，詐團會立刻用來撥打詐騙電話或洗錢。請爸媽第一時間聯繫電信公司或銀行停用，並保留證據報警，才能止損並證明孩子也是受害／被誘騙者。`
+      },
+      {
+        id: `post5`,
+        question: `孩子哭著說自己被網友威脅「不匯錢就把私密照傳給全班」，此時家長的態度與行動應優先掌握哪兩件事？`,
+        options: [
+          `先質問孩子為什麼這麼不懂事，再替他匯錢解決`,
+          `告知孩子「被騙不丟臉，爸媽會陪你」，並嚴守不再傳、不付錢、保留所有截圖證據、立即報警（110）`,
+          `請孩子自己封鎖對方，不要讓別人知道`,
+          `聯繫學校要求同學不准看網路訊息`
+        ],
+        correct: 1,
+        explanation: `「被騙不丟臉，請勇敢說出來」是課程核心精神。家長先接住情緒，孩子才敢交出完整證據；接著徹底執行「不再傳、不付錢、保留紀錄、報警」，才能真正終止威脅。`
+      }
+    ];
+
+    const DM_SCENARIOS = [
+      {
+        id: `dm1`,
+        label: `私訊 1｜遊戲免費送帳號`,
+        platform: `抖音 / 手遊私訊`,
+        text: `「恭喜！你被抽中免費獲得熱門手遊頂級帳號，加官方客服 LINE 領取！」`,
+        tactic: `免費送東西 ＋ 假客服導流`,
+        analysis: `利用青少年對稀有虛寶或頂級帳號的渴望，先用「免費抽中」卸下防備，再要求加「官方客服 LINE」脫離原本平台監管。後續往往會要求提供門號驗證碼、甚至寄出 SIM 卡（即真實 A 卡案例）。`
+      },
+      {
+        id: `dm2`,
+        label: `私訊 2｜在家滑手機高薪`,
+        platform: `IG 陌生私訊 / 限動廣告`,
+        text: `「學生在家滑手機，日領 1,500！只要提供帳戶收款，免經驗，不用告訴家人。」`,
+        tactic: `輕鬆高薪 ＋ 要你保密`,
+        analysis: `以低門檻高薪吸引想經濟獨立的國中生，並刻意加上「不用告訴家人」隔絕家長把關。這就是典型的人頭帳戶與車手招募陷阱，一旦交出帳戶或幫忙領錢，將面臨加重詐欺刑責與民事賠償。`
+      },
+      {
+        id: `dm3`,
+        label: `私訊 3｜購物帳戶遭凍結`,
+        platform: `網購平台假通知 / 簡訊`,
+        text: `「你的購物帳戶因異常已被凍結，請 10 分鐘內點連結驗證，否則永久停權。」`,
+        tactic: `製造恐慌 ＋ 限時壓力`,
+        analysis: `用「凍結、永久停權」製造焦慮，再以「10 分鐘內」壓縮思考時間，讓孩子不敢驚動家長就急著點連結輸入個資與銀行驗證碼。遇到這種倒數計時壓力，務必先停下來問大人。`
+      }
+    ];
+
+    const CASE_CARDS = {
+      A: {
+        badge: `A 卡真實案例`,
+        title: `抖音送遊戲帳號 → 13 歲國中生寄出 SIM 卡，門號被拿去打詐騙電話`,
+        parentInsight: `家長容易誤以為「只是寄一張沒什麼餘額的 SIM 卡沒關係」，其實手機門號正是詐騙集團用來註冊帳號、撥打詐騙電話的犯罪工具！`,
+        steps: [
+          { num: `1`, label: `誰傳的？`, answer: `抖音上的陌生帳號，自稱遊戲官方或送帳號的福利帳號（通常非真實認證帳號）。` },
+          { num: `2`, label: `要他做什麼？`, answer: `要求加上 LINE 聯繫後，以驗證身分或手續為由，請國中生寄出自己的手機 SIM 卡。` },
+          { num: `3`, label: `用什麼話術吸引他？`, answer: `「免費送頂級遊戲帳號」，利用青少年想擁有高級角色與裝備的心態。` },
+          { num: `4`, label: `哪裡怪？`, answer: `領取遊戲帳號根本不需要實體手機 SIM 卡，更不可能要求把門號寄給陌生人。` },
+          { num: `5`, label: `如果發生了怎麼做？`, answer: `絕對不寄出任何卡片與證件；若已寄出，請爸媽立刻聯繫電信公司停用門號，保留對話紀錄後報警。` }
+        ]
+      },
+      B: {
+        badge: `B 卡真實案例（親職成功示範）`,
+        title: `國中生深夜網購跳出假「帳戶凍結」，阿嬤帶他去派出所，成功攔截！`,
+        parentInsight: `這個案例告訴所有家長：孩子半夜慌張求助時，長輩只要「穩住不先責罵、陪著去查證」，就能直接把詐騙擋在門外！`,
+        steps: [
+          { num: `1`, label: `誰傳的？`, answer: `深夜網購時跳出的假冒購物平台客服或系統警示訊息。` },
+          { num: `2`, label: `要他做什麼？`, answer: `要求在極短時間內點擊陌生連結、進行「解凍驗證」或操作網銀轉帳／給驗證碼。` },
+          { num: `3`, label: `用什麼話術吸引他？`, answer: `「帳戶異常凍結、不馬上驗證會受罰或停權」，用製造恐慌與限時壓力讓人腦袋空白。` },
+          { num: `4`, label: `哪裡怪？`, answer: `正規網購平台不會在半夜以倒數計時逼迫用戶點擊外部連結，更不會透過私人通訊要求轉帳解除設定。` },
+          { num: `5`, label: `學阿嬤怎麼做？`, answer: `先停下來不點擊！孩子勇敢告訴家裡的阿嬤，阿嬤立刻帶著孩子直接到派出所請員警確認，零損失成功攔截。` }
+        ]
+      },
+      C: {
+        badge: `C 卡真實案例`,
+        title: `10–15 歲少年經同學介紹「出門領錢」，第一次當車手就被抓`,
+        parentInsight: `青少年很容易因為「是認識的同學介紹的」而降低戒心。家長要特別留意孩子突然多出不明零用錢，或常說要「幫朋友拿東西、領錢」。`,
+        steps: [
+          { num: `1`, label: `誰傳的？`, answer: `看似熟識的同學或學長姐介紹，背後其實是透過校園人際網滲透的詐騙集團。` },
+          { num: `2`, label: `要他做什麼？`, answer: `只要「出門去超商或 ATM 幫忙領錢」或代收包裹再交給上游，就能賺取輕鬆外快。` },
+          { num: `3`, label: `用什麼話術吸引他？`, answer: `「很輕鬆、同學都在做、未成年不會被關」，結合輕鬆高薪與同儕從眾心理。` },
+          { num: `4`, label: `哪裡怪？`, answer: `如果只是正常領錢，為什麼對方不自己去領，還要花上千元請國中生跑腿？` },
+          { num: `5`, label: `家長與孩子怎麼做？`, answer: `立刻拒絕「幫忙領錢／收包裹／借帳戶」，告訴孩子這就是刑法加重詐欺的車手行為；並將截圖交給導師、輔導老師或學務處，防止更多同學受騙。` }
+        ]
+      }
+    };
+
+    const SOP_DATA = {
+      unsure: {
+        level: `info`,
+        badge: `查證優先`,
+        title: `不確定是不是詐騙？請啟動「165 ＋ 問大人」雙重查證`,
+        actions: [
+          `先讓孩子停止回覆訊息、不點任何連結、不給驗證碼。`,
+          `把完整對話與帳號首頁截圖，與爸媽、導師、輔導老師或學務處一起判斷，「不要自己一個人決定」。`,
+          `直接撥打「165 反詐騙諮詢專線」詢問（24 小時免費諮詢），或上「165 全民防騙網」、「165 打詐儀錶板」核對最新詐騙手法。`
+        ]
+      },
+      threat: {
+        level: `alert`,
+        badge: `緊急危險`,
+        title: `正在被威脅恐嚇？立刻撥打 110 報警`,
+        actions: [
+          `立刻撥打 110 報警，或由家長直接陪同前往最近的派出所。`,
+          `不要因為害怕而獨自依對方指示出面、匯款或寄出物品。`,
+          `保留對方所有威脅文字、語音與帳號資訊，交由警方處理。`
+        ]
+      },
+      paid: {
+        level: `alert`,
+        badge: `火速止損`,
+        title: `已給出帳號、驗證碼或付錢？立刻停用帳戶／門號並報警`,
+        actions: [
+          `請爸媽第一時間聯繫銀行客服（辦理止付、掛失或凍結帳戶）或電信公司（立刻停用遭寄出的 SIM 卡門號）。`,
+          `完整截圖保存對話紀錄、匯款收據、寄件單號與對方帳號資訊。`,
+          `攜帶上述紀錄立刻至派出所報警，同時向 165 備案通報。`
+        ]
+      },
+      photo: {
+        level: `alert`,
+        badge: `保護隱私`,
+        title: `被要求傳私密照或被拿照片威脅？嚴守「四不原則」`,
+        actions: [
+          `【不再傳】：無論對方如何威脅利誘，絕對不再傳送任何一張照片或影片。`,
+          `【不付錢】：付了第一次只會引來無止盡的勒索，絕不匯款或買點數卡。`,
+          `【保留紀錄】：千萬不要因為害怕而刪除對話或封鎖清光，保留截圖作為警方追查證據。`,
+          `【告訴大人並報警】：先讓孩子安心「這不是你的錯」，由家長陪同立刻撥打 110 報警。`
+        ]
+      }
+    };
+
+    const PARENT_ROLES = [`爸爸`, `媽媽`, `祖父母`, `其他親友／監護人`];
+
+    // =========================================================================
+    // Application State (Persisted via localStorage)
+    // =========================================================================
+    function createDefaultState() {
+      return {
+        basicInfo: { className: ``, parentRole: ``, parentName: `` },
+        pretest: { answers: {}, submitted: false, score: null, attempts: 0 },
+        posttest: { answers: {}, submitted: false, score: null, attempts: 0 },
+        dmChoices: {},
+        accountPick: null,
+        selectedCase: `A`,
+        selectedSop: `unsure`,
+        familyCard: {
+          headline: ``,
+          phrase: ``,
+          motto: ``,
+          help: ``
+        },
+        submission: { id: null, done: false, sentAt: `` }
+      };
+    }
+
+    let appState = createDefaultState();
+
+    // 送出按鈕的暫時狀態（不存進 localStorage）
+    let submitUi = { sending: false, kind: ``, message: `` };
+
+    // =========================================================================
+    // Persistence Helpers
+    // =========================================================================
+    function saveState() {
+      try {
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        // 無痕模式或儲存空間被封鎖時，仍可正常作答，只是重新整理後不會保留
+      }
+      // 任何作答變動都同步更新「送出問卷」區的完成清單
+      renderSubmitPanel();
+    }
+
+    function loadState() {
+      try {
+        const raw = window.localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (!saved || typeof saved !== `object`) return;
+
+        const merged = createDefaultState();
+        Object.keys(merged).forEach((key) => {
+          if (saved[key] === undefined || saved[key] === null) return;
+          const isPlainObject = merged[key] !== null && typeof merged[key] === `object`;
+          merged[key] = isPlainObject ? Object.assign(merged[key], saved[key]) : saved[key];
+        });
+        appState = merged;
+      } catch (e) {
+        // Use default state
+      }
+    }
+
+    // =========================================================================
+    // Render Functions
+    // =========================================================================
+    function renderQuiz(type) {
+      const questions = type === `pretest` ? PRETEST_QUESTIONS : POSTTEST_QUESTIONS;
+      const stateSlice = appState[type];
+      const container = document.getElementById(`${type}-container`);
+      if (!container) return;
+
+      const letters = [`A`, `B`, `C`, `D`];
+      let html = ``;
+
+      questions.forEach((q, qIdx) => {
+        const picked = stateSlice.answers[q.id];
+        html += `<div class="quiz-item">`;
+        html += `<div class="quiz-question"><span class="q-num">Q${qIdx + 1}</span><span>${q.question}</span></div>`;
+        html += `<div class="options-list">`;
+
+        q.options.forEach((optText, optIdx) => {
+          let cls = `option-btn`;
+          if (stateSlice.submitted) {
+            if (optIdx === q.correct) {
+              cls += ` is-correct`;
+            } else if (picked === optIdx && optIdx !== q.correct) {
+              cls += ` is-wrong`;
+            }
+          } else if (picked === optIdx) {
+            cls += ` selected`;
+          }
+          const disabledAttr = stateSlice.submitted ? `disabled` : ``;
+          html += `<button type="button" class="${cls}" ${disabledAttr} onclick="selectOption('${type}', '${q.id}', ${optIdx})">`;
+          html += `<span class="option-marker">${letters[optIdx]}</span>`;
+          html += `<span>${optText}</span>`;
+          html += `</button>`;
+        });
+
+        html += `</div>`;
+
+        if (stateSlice.submitted) {
+          const isOk = picked === q.correct;
+          html += `<div class="feedback-box ${isOk ? `ok` : `wrong`}">`;
+          html += `<strong>${isOk ? `判斷正確` : `建議修正（正解為 ${letters[q.correct]}）`}：</strong>${q.explanation}`;
+          html += `</div>`;
+        }
+
+        html += `</div>`;
+      });
+
+      container.innerHTML = html;
+      updateQuizChrome(type);
+    }
+
+    function updateQuizChrome(type) {
+      const questions = type === `pretest` ? PRETEST_QUESTIONS : POSTTEST_QUESTIONS;
+      const stateSlice = appState[type];
+      const answeredCount = Object.keys(stateSlice.answers).length;
+      const totalCount = questions.length;
+
+      const progressEl = document.getElementById(`${type}-progress-text`);
+      const badgeEl = document.getElementById(`${type}-badge`);
+      const submitBtn = document.getElementById(`btn-submit-${type}`);
+      const redoBtn = document.getElementById(`btn-redo-${type}`);
+      const summaryEl = document.getElementById(`${type}-summary-inline`);
+
+      if (stateSlice.submitted) {
+        if (progressEl) progressEl.textContent = `已完成批改，共答對 ${(stateSlice.score || 0) / 20} / ${totalCount} 題`;
+        if (badgeEl) {
+          badgeEl.textContent = `得分 ${stateSlice.score} 分`;
+          badgeEl.dataset.status = stateSlice.score >= 80 ? `ok` : `warn`;
+        }
+        if (submitBtn) submitBtn.style.display = `none`;
+        if (redoBtn) redoBtn.style.display = `inline-flex`;
+        if (summaryEl) {
+          summaryEl.textContent = stateSlice.score >= 80
+            ? `防詐觀念非常紮實！請對照下方單元深化親職應對細節。`
+            : `已為您標出觀念盲點，建議重點閱讀下方反詐 5 步驟與法律紅線。`;
+        }
+      } else {
+        if (progressEl) progressEl.textContent = `已作答 ${answeredCount} / ${totalCount} 題`;
+        if (badgeEl) {
+          badgeEl.textContent = answeredCount === totalCount ? `可送出批改` : `作答中`;
+          badgeEl.dataset.status = answeredCount === totalCount ? `ok` : `info`;
+        }
+        if (submitBtn) {
+          submitBtn.style.display = `inline-flex`;
+          submitBtn.disabled = answeredCount < totalCount;
+        }
+        if (redoBtn) redoBtn.style.display = `none`;
+        if (summaryEl) {
+          summaryEl.textContent = answeredCount < totalCount
+            ? `請完成全部 ${totalCount} 題後即可批改`
+            : `已全部作答，點擊左側按鈕查看成績與解析`;
+        }
+      }
+    }
+
+    function renderDmSimulator() {
+      const grid = document.getElementById(`dm-simulator-grid`);
+      if (!grid) return;
+
+      let html = ``;
+      DM_SCENARIOS.forEach((dm) => {
+        const choice = appState.dmChoices[dm.id];
+        html += `<article class="dm-card">`;
+        html += `<div>`;
+        html += `<div class="dm-source">${dm.label} · ${dm.platform}</div>`;
+        html += `<div class="dm-bubble">${dm.text}</div>`;
+        html += `</div>`;
+
+        html += `<div class="dm-actions">`;
+        html += `<button type="button" class="dm-choice-btn ${choice === `reply` ? `active-reply` : ``}" onclick="pickDm('${dm.id}', 'reply')">`;
+        html += `<i data-lucide="circle" style="width:16px;height:16px;" aria-hidden="true"></i><span>可能會回</span>`;
+        html += `</button>`;
+        html += `<button type="button" class="dm-choice-btn ${choice === `ignore` ? `active-ignore` : ``}" onclick="pickDm('${dm.id}', 'ignore')">`;
+        html += `<i data-lucide="x" style="width:16px;height:16px;" aria-hidden="true"></i><span>不會回</span>`;
+        html += `</button>`;
+        html += `</div>`;
+
+        if (choice) {
+          const isSafe = choice === `ignore`;
+          html += `<div class="feedback-box ${isSafe ? `ok` : `wrong`}">`;
+          html += `<div style="font-weight:700; margin-bottom: var(--space-xs);">`;
+          html += isSafe
+            ? `判斷正確！這則私訊是詐騙話術`
+            : `小心！這則其實是真實出現過的詐騙話術`;
+          html += `</div>`;
+          html += `<div style="margin-bottom: var(--space-xs);"><strong>核心話術：</strong>${dm.tactic}</div>`;
+          html += `<div>${dm.analysis}</div>`;
+          html += `</div>`;
+        }
+
+        html += `</article>`;
+      });
+
+      grid.innerHTML = html;
+      refreshLucideIcons();
+    }
+
+    function renderAccountChallenge() {
+      const realBtn = document.getElementById(`acc-btn-real`);
+      const fakeBtn = document.getElementById(`acc-btn-fake`);
+      const feedback = document.getElementById(`account-feedback`);
+      if (!realBtn || !fakeBtn || !feedback) return;
+
+      realBtn.classList.remove(`is-correct`, `is-wrong`);
+      fakeBtn.classList.remove(`is-correct`, `is-wrong`);
+
+      if (!appState.accountPick) {
+        feedback.innerHTML = ``;
+        return;
+      }
+
+      if (appState.accountPick === `fake`) {
+        fakeBtn.classList.add(`is-correct`);
+        feedback.innerHTML = `
+          <div class="feedback-box ok">
+            <strong>答對了！<code>chifjthlsxsw08</code> 高度可能是假帳號。</strong>
+            帳號名稱由毫無語意的亂碼英文字母組成，是詐騙集團批次產生的免洗帳號常見特徵；相對地，<code>chen.yuting_08</code> 符合一般學生姓名的拼音習慣。提醒孩子：收到私訊先看帳號名稱、頭貼與貼文歷史是否像真人！
+          </div>`;
+      } else {
+        realBtn.classList.add(`is-wrong`);
+        fakeBtn.classList.add(`is-correct`);
+        feedback.innerHTML = `
+          <div class="feedback-box wrong">
+            <strong>再仔細比對看看：其實 <code>chifjthlsxsw08</code> 才是可疑假帳號！</strong>
+            <code>chen.yuting_08</code> 是常見的台灣學生姓名拼音，而 <code>chifjthlsxsw08</code> 為無意義的隨機亂碼組合，常為詐團批次申請用來私訊國中生的免洗帳號。陪孩子滑手機時，可以一起觀察帳號 ID 與過往貼文是否自然。
+          </div>`;
+      }
+    }
+
+    function renderCaseDetail() {
+      const panel = document.getElementById(`case-detail-panel`);
+      if (!panel) return;
+      const key = appState.selectedCase || `A`;
+      const data = CASE_CARDS[key] || CASE_CARDS.A;
+
+      [`A`, `B`, `C`].forEach((c) => {
+        const btn = document.getElementById(`tab-case-${c}`);
+        if (btn) btn.classList.toggle(`active`, c === key);
+      });
+
+      let html = `<div style="display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-sm); margin-bottom: var(--space-sm);">`;
+      html += `<span class="chip" data-status="${key === `B` ? `ok` : `alert`}">${data.badge}</span>`;
+      html += `</div>`;
+      html += `<h3 class="subhead">${data.title}</h3>`;
+      html += `<div class="callout" style="margin: var(--space-md) 0;">`;
+      html += `<div class="callout-title">家長重點筆記</div>`;
+      html += `<p style="margin:0;">${data.parentInsight}</p>`;
+      html += `</div>`;
+
+      html += `<div class="step-list">`;
+      data.steps.forEach((s) => {
+        html += `<div class="step-row">`;
+        html += `<div class="step-key"><span class="step-num-pill">${s.num}</span><span>${s.label}</span></div>`;
+        html += `<div>${s.answer}</div>`;
+        html += `</div>`;
+      });
+      html += `</div>`;
+
+      panel.innerHTML = html;
+    }
+
+    function renderSopDetail() {
+      const panel = document.getElementById(`sop-detail-panel`);
+      if (!panel) return;
+      const key = appState.selectedSop || `unsure`;
+      const data = SOP_DATA[key] || SOP_DATA.unsure;
+
+      Object.keys(SOP_DATA).forEach((k) => {
+        const btn = document.getElementById(`sop-btn-${k}`);
+        if (btn) btn.classList.toggle(`active`, k === key);
+      });
+
+      panel.dataset.level = data.level;
+      let html = `<span class="chip" data-status="${data.level === `alert` ? `alert` : `info`}">${data.badge}</span>`;
+      html += `<h4 class="subhead" style="margin-top: var(--space-sm);">${data.title}</h4>`;
+      html += `<ul style="margin: var(--space-sm) 0 0; padding-left: 1.25rem;">`;
+      data.actions.forEach((act) => {
+        html += `<li style="margin-bottom: var(--space-xs);">${act}</li>`;
+      });
+      html += `</ul>`;
+
+      panel.innerHTML = html;
+    }
+
+    function renderFamilyCardInputs() {
+      const fields = [`headline`, `phrase`, `motto`, `help`];
+      fields.forEach((f) => {
+        const el = document.getElementById(`card-${f}`);
+        if (el && appState.familyCard[f] !== undefined) {
+          el.value = appState.familyCard[f];
+        }
+      });
+    }
+
+    function renderDashboardAndChart() {
+      // Top summary cards
+      const preVal = document.getElementById(`stat-pretest-val`);
+      const preCap = document.getElementById(`stat-pretest-cap`);
+      const preCard = document.getElementById(`card-pretest-stat`);
+
+      if (appState.pretest.submitted && appState.pretest.score !== null) {
+        if (preVal) preVal.textContent = `${appState.pretest.score} 分`;
+        if (preCap) {
+          preCap.textContent = appState.pretest.score >= 80 ? `起始直覺良好，繼續精進親職細節` : `已建立學習基準，適合對照課程重點`;
+          preCap.dataset.status = appState.pretest.score >= 80 ? `ok` : `info`;
+        }
+        if (preCard) preCard.dataset.status = appState.pretest.score >= 80 ? `ok` : `warn`;
+      } else {
+        if (preVal) preVal.textContent = `尚未完成`;
+        if (preCap) {
+          preCap.textContent = `先做 5 題前測，了解防詐直覺`;
+          preCap.dataset.status = `info`;
+        }
+        if (preCard) preCard.dataset.status = `info`;
+      }
+
+      // Lab progress (3 DMs + 1 account check = 4)
+      const dmDone = Object.keys(appState.dmChoices).length;
+      const accDone = appState.accountPick ? 1 : 0;
+      const labTotal = dmDone + accDone;
+      const labVal = document.getElementById(`stat-lab-val`);
+      const labCap = document.getElementById(`stat-lab-cap`);
+      const labCard = document.getElementById(`card-lab-stat`);
+      if (labVal) labVal.textContent = `${labTotal} / 4`;
+      if (labCap) {
+        labCap.textContent = labTotal === 4 ? `已完成全部私訊與假帳號實戰` : `包含 3 則私訊體驗與假帳號辨識`;
+        labCap.dataset.status = labTotal === 4 ? `ok` : `info`;
+      }
+      if (labCard) labCard.dataset.status = labTotal === 4 ? `ok` : `info`;
+
+      // Posttest card
+      const postVal = document.getElementById(`stat-posttest-val`);
+      const postCap = document.getElementById(`stat-posttest-cap`);
+      const postCard = document.getElementById(`card-posttest-stat`);
+      if (appState.posttest.submitted && appState.posttest.score !== null) {
+        if (postVal) postVal.textContent = `${appState.posttest.score} 分`;
+        if (postCap) {
+          postCap.textContent = appState.posttest.score >= 80 ? `已達 80 分以上安心防護目標` : `建議重溫錯題解析後再次挑戰`;
+          postCap.dataset.status = appState.posttest.score >= 80 ? `ok` : `alert`;
+        }
+        if (postCard) postCard.dataset.status = appState.posttest.score >= 80 ? `ok` : `alert`;
+      } else {
+        if (postVal) postVal.textContent = `尚未完成`;
+        if (postCap) {
+          postCap.textContent = `完成課程後驗收學習成果`;
+          postCap.dataset.status = `info`;
+        }
+        if (postCard) postCard.dataset.status = `info`;
+      }
+
+      // Growth card
+      const growVal = document.getElementById(`stat-growth-val`);
+      const growCap = document.getElementById(`stat-growth-cap`);
+      const growCard = document.getElementById(`card-growth-stat`);
+      if (appState.pretest.submitted && appState.posttest.submitted) {
+        const diff = appState.posttest.score - appState.pretest.score;
+        const sign = diff > 0 ? `+` : ``;
+        if (growVal) growVal.textContent = `${sign}${diff} 分`;
+        if (growCap) {
+          growCap.textContent = diff > 0
+            ? `防詐判別力明顯提升！`
+            : (appState.posttest.score >= 80 ? `持續維持高分防護水準` : `可針對錯題重看案例解剖`);
+          growCap.dataset.status = appState.posttest.score >= 80 ? `ok` : `info`;
+        }
+        if (growCard) growCard.dataset.status = appState.posttest.score >= 80 ? `ok` : `info`;
+      } else {
+        if (growVal) growVal.textContent = `—`;
+        if (growCap) {
+          growCap.textContent = `完成前、後測後自動計算進步分數`;
+          growCap.dataset.status = `info`;
+        }
+        if (growCard) growCard.dataset.status = `info`;
+      }
+
+      renderComparisonSvg();
+    }
+
+    function renderComparisonSvg() {
+      const wrap = document.getElementById(`comparison-chart-wrap`);
+      const caption = document.getElementById(`chart-narrative-caption`);
+      if (!wrap) return;
+
+      const preScore = appState.pretest.submitted ? appState.pretest.score : 0;
+      const postScore = appState.posttest.submitted ? appState.posttest.score : 0;
+      const hasPre = appState.pretest.submitted;
+      const hasPost = appState.posttest.submitted;
+
+      if (caption) {
+        if (hasPre && hasPost) {
+          const diff = postScore - preScore;
+          caption.textContent = diff >= 0
+            ? `您的分數從前測 ${preScore} 分進步至後測 ${postScore} 分（+${diff} 分）；綠色帶為「80–100 分安心防護目標區間」。`
+            : `前測 ${preScore} 分、後測 ${postScore} 分；可對照下方錯題解析再次強化薄弱項目，目標進入綠色 80–100 分安心區間。`;
+        } else {
+          caption.textContent = `綠色參考區間帶代表「80–100 分安心防護目標」。完成前測與後測後，圖表會自動呈現您的成長軌跡。`;
+        }
+      }
+
+      // SVG geometry: horizontal bar chart with 80-100 green target band
+      const svgW = 680;
+      const svgH = 210;
+      const leftPad = 140;
+      const rightPad = 50;
+      const plotW = svgW - leftPad - rightPad;
+      const xFor = (val) => leftPad + (val / 100) * plotW;
+
+      const bandX = xFor(80);
+      const bandW = xFor(100) - bandX;
+
+      const preW = hasPre ? Math.max(4, (preScore / 100) * plotW) : 0;
+      const postW = hasPost ? Math.max(4, (postScore / 100) * plotW) : 0;
+
+      const svgHtml = `
+        <svg class="svg-chart" viewBox="0 0 ${svgW} ${svgH}" role="img" aria-label="前測與後測成績對照長條圖">
+          <!-- Target Reference Range Band (80-100) -->
+          <rect x="${bandX}" y="24" width="${bandW}" height="140" fill="var(--tertiary)" fill-opacity="0.14" rx="4"></rect>
+          <text x="${bandX + bandW / 2}" y="16" text-anchor="middle" font-size="12" font-weight="700" fill="var(--secondary)">
+            安心防護目標區間 (80–100分)
+          </text>
+
+          <!-- Vertical Gridlines -->
+          ${[0, 20, 40, 60, 80, 100].map((tick) => {
+            const x = xFor(tick);
+            return `
+              <line x1="${x}" y1="24" x2="${x}" y2="164" stroke="var(--outline-variant)" stroke-width="1" ${tick === 80 ? `stroke-dasharray="4 3"` : ``}></line>
+              <text x="${x}" y="185" text-anchor="middle" font-size="12" fill="var(--on-surface-variant)">${tick}</text>
+            `;
+          }).join(``)}
+
+          <!-- Baseline -->
+          <line x1="${leftPad}" y1="24" x2="${leftPad}" y2="164" stroke="var(--outline)" stroke-width="1.5"></line>
+
+          <!-- Pre-test row -->
+          <text x="${leftPad - 14}" y="68" text-anchor="end" font-size="14" font-weight="700" fill="var(--on-surface)">互動前測</text>
+          <rect x="${leftPad}" y="46" width="${plotW}" height="32" fill="var(--surface-container-low)" rx="4"></rect>
+          ${hasPre
+            ? `<rect x="${leftPad}" y="46" width="${preW}" height="32" fill="var(--data-1)" rx="4"></rect>
+               <text x="${Math.min(xFor(100) - 8, leftPad + preW + 10)}" y="67" font-size="14" font-weight="800" fill="var(--on-surface)">${preScore} 分</text>`
+            : `<text x="${leftPad + 12}" y="67" font-size="13" fill="var(--on-surface-variant)">尚未測驗</text>`
+          }
+
+          <!-- Post-test row -->
+          <text x="${leftPad - 14}" y="132" text-anchor="end" font-size="14" font-weight="700" fill="var(--on-surface)">互動後測</text>
+          <rect x="${leftPad}" y="110" width="${plotW}" height="32" fill="var(--surface-container-low)" rx="4"></rect>
+          ${hasPost
+            ? `<rect x="${leftPad}" y="110" width="${postW}" height="32" fill="${postScore >= 80 ? `var(--data-2)` : `var(--data-3)`}" rx="4"></rect>
+               <text x="${Math.min(xFor(100) - 8, leftPad + postW + 10)}" y="131" font-size="14" font-weight="800" fill="var(--on-surface)">${postScore} 分</text>`
+            : `<text x="${leftPad + 12}" y="131" font-size="13" fill="var(--on-surface-variant)">尚未測驗</text>`
+          }
+        </svg>
+      `;
+
+      wrap.innerHTML = svgHtml;
+    }
+
+    function renderBasicInfo() {
+      const classEl = document.getElementById(`info-class`);
+      const nameEl = document.getElementById(`info-name`);
+      if (classEl) classEl.value = appState.basicInfo.className;
+      if (nameEl) nameEl.value = appState.basicInfo.parentName;
+      renderParentRoles();
+    }
+
+    function renderParentRoles() {
+      const group = document.getElementById(`info-role-group`);
+      if (!group) return;
+      group.innerHTML = PARENT_ROLES.map((role) => {
+        const on = appState.basicInfo.parentRole === role;
+        return `<button type="button" role="radio" aria-checked="${on}" class="choice-btn${on ? ` selected` : ``}" onclick="pickParentRole('${role}')">${role}</button>`;
+      }).join(``);
+    }
+
+    function getCompletion() {
+      const info = appState.basicInfo;
+      const dmDone = DM_SCENARIOS.filter((dm) => appState.dmChoices[dm.id]).length;
+      const cardDone = [`headline`, `phrase`, `motto`, `help`]
+        .filter((f) => (appState.familyCard[f] || ``).trim()).length;
+
+      return [
+        { label: `基本資料（班級、身分）`, done: Boolean(info.className.trim() && info.parentRole), required: true, href: `#basic-info` },
+        { label: `前測已批改`, done: appState.pretest.submitted, required: true, href: `#pretest` },
+        { label: `3 則私訊判斷（${dmDone}/3）`, done: dmDone === 3, required: false, href: `#scam-patterns` },
+        { label: `假帳號判斷`, done: Boolean(appState.accountPick), required: false, href: `#scam-patterns` },
+        { label: `家庭反詐 4 格卡（${cardDone}/4）`, done: cardDone === 4, required: false, href: `#parenting-sop` },
+        { label: `後測已批改`, done: appState.posttest.submitted, required: true, href: `#posttest` }
+      ];
+    }
+
+    function renderSubmitPanel() {
+      const list = document.getElementById(`submit-checklist`);
+      const area = document.getElementById(`submit-area`);
+      if (!list || !area) return;
+
+      const items = getCompletion();
+      list.innerHTML = items.map((item) => {
+        const icon = item.done ? `✓` : (item.required ? `!` : `·`);
+        const tag = item.done ? `已完成` : (item.required ? `必填` : `建議完成`);
+        return `<li data-done="${item.done}" data-required="${item.required}">`
+          + `<a href="${item.href}"><span class="check-icon" aria-hidden="true">${icon}</span>`
+          + `<span>${item.label}</span><span class="check-tag">${tag}</span></a></li>`;
+      }).join(``);
+
+      if (appState.submission.done) {
+        area.innerHTML = `
+          <div class="success-panel" role="status">
+            <div class="success-title">已成功送出，謝謝您！</div>
+            <p>送出時間：${escapeHtml(appState.submission.sentAt)}。您仍可繼續瀏覽本頁內容。</p>
+            <p style="font-size: var(--label-size);">若這台 iPad 要交給下一位家長使用，請按下方按鈕（需連按兩次確認）清除本機紀錄。</p>
+            <button type="button" class="btn btn-secondary btn-lg" onclick="resetAllProgress(this)">換下一位家長作答</button>
+          </div>`;
+        return;
+      }
+
+      const missing = items.filter((item) => item.required && !item.done);
+      const canSend = missing.length === 0 && !submitUi.sending;
+
+      let html = `<button type="button" class="btn btn-primary btn-lg btn-block" id="btn-send-survey" ${canSend ? `` : `disabled`} onclick="sendSurvey()">`;
+      html += submitUi.sending ? `送出中，請稍候…` : `送出問卷`;
+      html += `</button>`;
+
+      let message = submitUi.message;
+      let kind = submitUi.kind;
+      if (!message && missing.length > 0) {
+        message = `尚未完成必填項目：${missing.map((m) => m.label.replace(/（.*）/, ``)).join(`、`)}。點上方黃色項目可直接跳過去。`;
+        kind = `info`;
+      }
+      if (message) {
+        html += `<div class="submit-status" data-state="${kind}" role="status" aria-live="polite">${escapeHtml(message)}</div>`;
+      }
+      area.innerHTML = html;
+    }
+
+    function escapeHtml(text) {
+      return String(text == null ? `` : text)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`);
+    }
+
+    function refreshLucideIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    // =========================================================================
+    // Interactive Event Handlers (Hoisted function declarations)
+    // =========================================================================
+    function selectOption(type, qId, optIdx) {
+      if (appState[type].submitted) return;
+      appState[type].answers[qId] = optIdx;
+      renderQuiz(type);
+      saveState();
+    }
+
+    function submitQuiz(type) {
+      const questions = type === `pretest` ? PRETEST_QUESTIONS : POSTTEST_QUESTIONS;
+      const stateSlice = appState[type];
+      if (Object.keys(stateSlice.answers).length < questions.length) return;
+
+      let correctCount = 0;
+      questions.forEach((q) => {
+        if (stateSlice.answers[q.id] === q.correct) correctCount++;
+      });
+
+      stateSlice.submitted = true;
+      stateSlice.score = correctCount * 20;
+      stateSlice.attempts = (stateSlice.attempts || 0) + 1;
+
+      renderQuiz(type);
+      renderDashboardAndChart();
+      saveState();
+    }
+
+    function resetQuizOnly(type, btn) {
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `再點一次確認重做`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.textContent = type === `pretest` ? `重新作答前測` : `重新作答後測`;
+      }
+      appState[type] = { answers: {}, submitted: false, score: null, attempts: appState[type].attempts || 0 };
+      renderQuiz(type);
+      renderDashboardAndChart();
+      saveState();
+    }
+
+    function updateBasicInfo(field, value) {
+      appState.basicInfo[field] = value;
+      saveState();
+    }
+
+    function pickParentRole(role) {
+      appState.basicInfo.parentRole = role;
+      renderParentRoles();
+      saveState();
+    }
+
+    function pickDm(dmId, choice) {
+      appState.dmChoices[dmId] = choice;
+      renderDmSimulator();
+      renderDashboardAndChart();
+      saveState();
+    }
+
+    function pickAccount(pick) {
+      appState.accountPick = pick;
+      renderAccountChallenge();
+      renderDashboardAndChart();
+      saveState();
+    }
+
+    function selectCase(caseKey) {
+      appState.selectedCase = caseKey;
+      renderCaseDetail();
+      saveState();
+    }
+
+    function selectSop(sopKey) {
+      appState.selectedSop = sopKey;
+      renderSopDetail();
+      saveState();
+    }
+
+    function updateFamilyCard(field, value) {
+      appState.familyCard[field] = value;
+      const statusEl = document.getElementById(`family-card-status`);
+      if (statusEl) {
+        statusEl.textContent = `已自動儲存草稿`;
+        statusEl.className = `inline-notice ok`;
+      }
+      saveState();
+    }
+
+    function loadSampleFamilyCard() {
+      appState.familyCard = {
+        headline: `已讀回不回沒關係，遇到怪私訊先截圖問爸媽！`,
+        phrase: `免費送頂級遊戲帳號、日領1500兼職、限時10分鐘點連結、不要告訴家人`,
+        motto: `凡是要我保密不准問大人的好康或威脅，一律先停下來找爸媽！`,
+        help: `先截圖給爸媽看 → 不確定打 165 查證 → 遭威脅或已付款立刻打 110 報警`
+      };
+      renderFamilyCardInputs();
+      const statusEl = document.getElementById(`family-card-status`);
+      if (statusEl) {
+        statusEl.textContent = `已填入範例，您可隨時修改為符合自家習慣的用語`;
+        statusEl.className = `inline-notice ok`;
+      }
+      saveState();
+    }
+
+    function exportFamilyGuide() {
+      const card = appState.familyCard;
+      const headline = card.headline.trim() || `（尚未填寫：例如「已讀回不回，先問爸媽最保險！」）`;
+      const phrase = card.phrase.trim() || `（尚未填寫：免費送帳號、日領1500、限時凍結連結、要你保密）`;
+      const motto = card.motto.trim() || `（尚未填寫：只要要求對爸媽保密，就是 100% 詐騙）`;
+      const help = card.help.trim() || `（尚未填寫：截圖找爸媽、導師，或撥打 165 / 110）`;
+
+      const lines = [
+        `==================================================`,
+        `【我們家的社群反詐備忘單】`,
+        `改編自國中課堂教材《已讀回不回？社群反詐生存戰！》`,
+        `==================================================`,
+        ``,
+        `[1. 吸睛提醒標題]`,
+        headline,
+        ``,
+        `[2. 最須警覺的詐騙話術]`,
+        phrase,
+        ``,
+        `[3. 家庭破解金句]`,
+        motto,
+        ``,
+        `[4. 家庭專屬求助約定]`,
+        help,
+        ``,
+        `--------------------------------------------------`,
+        `【重要防詐專線與步驟】`,
+        `• 反詐 5 步驟：1.誰傳的 2.要我做什麼 3.用什麼話術 4.哪裡怪 5.我怎麼做`,
+        `• 法律紅線：未成年不是免死金牌！出借帳戶／SIM卡或當車手，涉刑法第339-4條加重詐欺（1–7年）及民法第187條父母連帶賠償。`,
+        `• 不確定是不是詐騙：打 165 反詐騙諮詢專線（或查 165 全民防騙網／打詐儀錶板）`,
+        `• 正在被威脅恐嚇：立刻打 110 報警`,
+        `• 已給帳號/驗證碼/付錢：聯繫銀行或電信公司停用，保留紀錄再報警`,
+        `• 被拿私密照威脅：不再傳、不付錢、保留紀錄、告訴大人並報警`,
+        `==================================================`
+      ];
+
+      const content = lines.join(`\n`);
+      const statusEl = document.getElementById(`family-card-status`);
+
+      try {
+        // 加上 BOM，讓 Windows 記事本也能正確顯示中文
+        const blob = new Blob([`﻿` + content], { type: `text/plain;charset=utf-8` });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement(`a`);
+        link.href = url;
+        link.download = `家庭反詐備忘單.txt`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 4000);
+        if (statusEl) {
+          statusEl.textContent = `已下載「家庭反詐備忘單.txt」（iPad 會存到「檔案」App 的「下載項目」）`;
+          statusEl.className = `inline-notice ok`;
+        }
+      } catch (e) {
+        if (statusEl) {
+          statusEl.textContent = `這台裝置無法下載檔案，建議直接截圖保存上方填寫內容`;
+          statusEl.className = `inline-notice`;
+        }
+      }
+    }
+
+    function resetAllProgress(btn) {
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.dataset.label = btn.textContent;
+        btn.textContent = `再點一次確認全部清除`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.textContent = btn.dataset.label || btn.textContent;
+      }
+
+      appState = createDefaultState();
+      submitUi = { sending: false, kind: ``, message: `` };
+
+      try {
+        window.localStorage.removeItem(STORAGE_KEY);
+      } catch (e) {
+        // ignore
+      }
+
+      renderAll();
+      saveState();
+      window.scrollTo(0, 0);
+    }
+
+    // =========================================================================
+    // 送出問卷到 Google Apps Script
+    // =========================================================================
+    function makeSubmissionId() {
+      if (window.crypto && typeof window.crypto.randomUUID === `function`) {
+        return window.crypto.randomUUID();
+      }
+      return `id-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
+    }
+
+    function formatNow() {
+      const d = new Date();
+      const pad = (n) => String(n).padStart(2, `0`);
+      return `${d.getFullYear()}/${pad(d.getMonth() + 1)}/${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+    }
+
+    function buildPayload() {
+      const letters = [`A`, `B`, `C`, `D`];
+      const info = appState.basicInfo;
+      const card = appState.familyCard;
+      const payload = {
+        submissionId: appState.submission.id,
+        className: info.className.trim(),
+        parentRole: info.parentRole,
+        parentName: info.parentName.trim()
+      };
+
+      // 每題記錄「選項字母 + ✔/✘」，例如 "B ✔"
+      const addQuiz = (type, prefix, questions) => {
+        const slice = appState[type];
+        questions.forEach((q, idx) => {
+          const picked = slice.answers[q.id];
+          payload[`${prefix}_q${idx + 1}`] = picked === undefined
+            ? ``
+            : `${letters[picked]} ${picked === q.correct ? `✔` : `✘`}`;
+        });
+        payload[`${prefix}_score`] = slice.submitted ? slice.score : ``;
+        payload[`${prefix}_attempts`] = slice.attempts || 0;
+      };
+      addQuiz(`pretest`, `pre`, PRETEST_QUESTIONS);
+      addQuiz(`posttest`, `post`, POSTTEST_QUESTIONS);
+
+      payload.growth = (appState.pretest.submitted && appState.posttest.submitted)
+        ? appState.posttest.score - appState.pretest.score
+        : ``;
+
+      DM_SCENARIOS.forEach((dm, idx) => {
+        const choice = appState.dmChoices[dm.id];
+        payload[`dm${idx + 1}`] = choice === `reply` ? `可能會回` : (choice === `ignore` ? `不會回` : ``);
+      });
+
+      payload.account = appState.accountPick === `fake`
+        ? `chifjthlsxsw08 ✔`
+        : (appState.accountPick === `real` ? `chen.yuting_08 ✘` : ``);
+
+      payload.card_headline = (card.headline || ``).trim();
+      payload.card_phrase = (card.phrase || ``).trim();
+      payload.card_motto = (card.motto || ``).trim();
+      payload.card_help = (card.help || ``).trim();
+
+      return payload;
+    }
+
+    async function sendSurvey() {
+      if (submitUi.sending || appState.submission.done) return;
+
+      const missing = getCompletion().filter((item) => item.required && !item.done);
+      if (missing.length > 0) return;
+
+      const url = GAS_URL.trim();
+      if (!/^https:\/\/script\.google\.com\/.+\/exec$/.test(url)) {
+        submitUi = { sending: false, kind: `error`, message: `尚未設定資料接收網址（GAS_URL），請通知現場老師。` };
+        renderSubmitPanel();
+        return;
+      }
+
+      // 同一位家長重送時沿用同一個編號，後端會自動略過重複資料
+      if (!appState.submission.id) {
+        appState.submission.id = makeSubmissionId();
+      }
+      submitUi = { sending: true, kind: `sending`, message: `資料傳送中，請不要關閉頁面…` };
+      saveState();
+
+      const controller = typeof AbortController === `function` ? new AbortController() : null;
+      const timer = controller ? setTimeout(() => controller.abort(), 25000) : null;
+
+      try {
+        const response = await fetch(url, {
+          method: `POST`,
+          // text/plain 屬於「簡單請求」，不會觸發 CORS 預檢
+          headers: { 'Content-Type': `text/plain;charset=utf-8` },
+          body: JSON.stringify(buildPayload()),
+          redirect: `follow`,
+          signal: controller ? controller.signal : undefined
+        });
+        const text = await response.text();
+        let result = null;
+        try {
+          result = JSON.parse(text);
+        } catch (e) {
+          result = null;
+        }
+        if (!result || result.ok !== true) {
+          throw new Error((result && result.error) || `伺服器回應格式不正確`);
+        }
+
+        appState.submission.done = true;
+        appState.submission.sentAt = formatNow();
+        submitUi = { sending: false, kind: ``, message: `` };
+        saveState();
+      } catch (err) {
+        const detail = err && err.name === `AbortError`
+          ? `連線逾時`
+          : ((err && err.message) || `未知錯誤`);
+        submitUi = {
+          sending: false,
+          kind: `error`,
+          message: `送出失敗，請確認網路連線後再按一次「送出問卷」；若一直失敗，請告訴現場老師。（${detail}）`
+        };
+        renderSubmitPanel();
+      } finally {
+        if (timer) clearTimeout(timer);
+      }
+    }
+
+    function renderAll() {
+      renderBasicInfo();
+      renderQuiz(`pretest`);
+      renderQuiz(`posttest`);
+      renderDmSimulator();
+      renderAccountChallenge();
+      renderCaseDetail();
+      renderSopDetail();
+      renderFamilyCardInputs();
+      renderDashboardAndChart();
+      renderSubmitPanel();
+      refreshLucideIcons();
+    }
+
+    // =========================================================================
+    // Initialization
+    // =========================================================================
+    function initApp() {
+      loadState();
+      renderAll();
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
